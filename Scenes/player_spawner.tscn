@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://ciayjpk00rcx6"]
+
+[ext_resource type="Script" uid="uid://d1rxv4tlh6f2l" path="res://Scripts/player_spawner.gd" id="1_qn1mc"]
+[ext_resource type="PackedScene" uid="uid://bkdcxmyjc8vwi" path="res://player.tscn" id="2_iwcbr"]
+[ext_resource type="Texture2D" uid="uid://cgo7qwefpvn7c" path="res://icon.svg" id="3_o4mbg"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_iwcbr"]
+radius = 60.299255
+
+[node name="PlayerSpawner" type="Area2D" unique_id=1038999235]
+script = ExtResource("1_qn1mc")
+player_scene = ExtResource("2_iwcbr")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1182985011]
+texture = ExtResource("3_o4mbg")
+
+[node name="Col" type="CollisionShape2D" parent="." unique_id=747521812]
+shape = SubResource("CircleShape2D_iwcbr")
+debug_color = Color(0.29411766, 0.47843137, 0.16862746, 0.56078434)

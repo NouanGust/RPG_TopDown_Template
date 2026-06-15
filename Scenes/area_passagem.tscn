@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://dkdfvtftu36ai"]
+
+[ext_resource type="Script" uid="uid://cwnnb617wd6ku" path="res://Scripts/area_passagem.gd" id="1_nf326"]
+[ext_resource type="Texture2D" uid="uid://cgo7qwefpvn7c" path="res://icon.svg" id="2_l6fed"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_l6fed"]
+size = Vector2(20, 160)
+
+[node name="AreaPassagem" type="Area2D" unique_id=223092995 groups=["Doors"]]
+script = ExtResource("1_nf326")
+
+[node name="SpawnPoint" type="Marker2D" parent="." unique_id=631652212]
+position = Vector2(0, 127)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1731227728]
+shape = SubResource("RectangleShape2D_l6fed")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1273548837]
+scale = Vector2(0.103515625, 1.2265626)
+texture = ExtResource("2_l6fed")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

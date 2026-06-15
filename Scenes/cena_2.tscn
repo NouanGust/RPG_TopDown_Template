@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://clhhayr8j5ydx"]
+
+[ext_resource type="Script" uid="uid://yfut3n2805j3" path="res://level.gd" id="1_ul4yh"]
+[ext_resource type="PackedScene" uid="uid://bkdcxmyjc8vwi" path="res://player.tscn" id="2_ib0os"]
+[ext_resource type="PackedScene" uid="uid://dkdfvtftu36ai" path="res://Scenes/area_passagem.tscn" id="2_usc5d"]
+
+[node name="Cena2" type="Node2D" unique_id=1942568201]
+script = ExtResource("1_ul4yh")
+player_scene = ExtResource("2_ib0os")
+
+[node name="AreaPassagem" parent="." unique_id=1992006919 instance=ExtResource("2_usc5d")]
+position = Vector2(501, 324)
+next_scene_path = "uid://bnmkbbbvxs37m"
+door_id = "mapa2_entrada_esquerda"
+target_door_id = "mapa1_saida_direita"
